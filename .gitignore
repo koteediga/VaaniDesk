@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.logs/
+.env
+logs/
+vaniidesk.db
+vaniidesk.db-shm
+vaniidesk.db-wal

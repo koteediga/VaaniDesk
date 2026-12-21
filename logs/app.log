@@ -1,0 +1,1660 @@
+2026-12-19 14:26:46,077 INFO vaniidesk Seed data already present
+2026-12-19 14:27:31,425 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:28:36,412 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:31:23,466 INFO vaniidesk Seed data already present
+2026-12-19 14:32:05,518 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:32:05,610 WARNING vaniidesk.audio Groq client unavailable: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-12-19 14:32:05,610 WARNING vaniidesk.agent Could not initialize Groq dialog client: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-12-19 14:34:11,221 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:34:52,372 INFO vaniidesk Seed data already present
+2026-12-19 14:34:55,015 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:35:03,004 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:35:03,272 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:35:37,101 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:35:37,641 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:36:09,839 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:36:10,008 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:39:09,296 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:39:09,454 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:39:17,136 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:39:32,255 INFO vaniidesk Seed data already present
+2026-12-19 14:39:45,309 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:42:04,577 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:43:42,598 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:44:26,075 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:44:27,932 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:45:46,109 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:45:51,087 INFO vaniidesk Seed data already present
+2026-12-19 14:45:52,133 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:46:11,036 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:46:11,103 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:49:01,642 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:49:01,688 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:49:02,704 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-19 14:49:02,733 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-19 14:49:04,544 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "/media/venkteshgondu/Data/AIVani/src/ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "/media/venkteshgondu/Data/AIVani/.venv/lib/python3.12/site-packages/starlette/websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-21 08:58:56,114 INFO vaniidesk Seed data already present
+2026-12-21 08:59:31,590 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 09:00:14,986 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:00:19,849 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:00:21,254 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:00:23,317 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:28,347 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:29,113 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:30,511 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:36,079 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:39,103 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:40,636 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:44,158 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:46,771 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:48,179 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:48,753 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:03:53,490 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:01,590 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:02,769 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:08,944 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:11,162 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:12,876 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:14,651 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:18,638 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:22,071 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:24,913 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:31,507 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:33,860 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:39,172 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:44,471 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:48,405 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:52,279 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:56,074 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:04:57,935 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:05,429 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:10,014 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:14,254 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:19,832 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:26,671 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:29,414 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:34,345 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:42,144 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:46,266 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:47,561 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:05:55,255 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:06:03,658 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:06:10,124 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:06:17,815 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:06:25,425 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:06:32,993 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:06:40,589 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:06:48,218 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:06:55,945 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:07:03,566 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:07:11,220 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:07:18,838 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:07:26,455 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:07:34,056 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:07:41,655 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:07:49,363 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:07:57,119 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:08:04,875 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:08:12,792 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:08:20,602 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:08:28,310 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:08:35,909 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:08:43,473 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:08:51,083 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:08:58,724 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:09:06,354 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:09:13,909 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:09:21,567 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:09:29,157 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:09:30,698 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:09:35,518 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:09:39,592 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:09:51,525 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:09:54,760 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:09:56,297 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:10:04,426 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:10:12,036 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:10:19,680 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:10:27,348 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:10:34,942 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:10:42,544 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:10:50,308 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:10:50,964 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:10:58,622 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:11:06,170 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:11:13,791 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:11:21,472 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:11:29,087 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:11:35,926 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:11:43,536 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:11:51,175 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:11:58,816 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:12:06,490 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:12:14,230 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:12:21,892 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:12:29,619 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:12:37,191 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:12:44,831 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:12:52,525 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:13:00,356 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:13:08,042 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:13:15,642 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:13:23,352 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:13:31,075 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:13:38,823 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:13:46,487 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:13:54,127 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:13:56,793 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:13:59,579 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:14:14,554 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:14:22,216 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:14:29,943 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:14:37,562 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:14:45,205 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:14:52,865 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:00,560 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:08,236 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:15,985 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:23,676 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:26,083 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:26,658 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:27,854 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:36,380 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:44,018 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:51,646 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:15:59,285 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:16:06,921 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:16:14,635 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:16:22,318 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:16:30,001 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:16:37,762 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:16:43,544 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:16:46,166 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:16:52,540 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:16:57,372 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:17:07,604 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:17:15,282 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:17:22,896 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:17:30,580 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:17:38,283 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:17:45,977 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:17:53,585 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:18:01,204 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:18:08,942 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:18:16,697 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:18:24,290 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:18:31,898 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:18:39,538 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:18:47,156 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:18:54,808 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:19:02,446 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:19:10,095 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:19:17,734 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:19:25,387 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:19:32,985 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:19:40,627 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:19:48,288 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:19:55,952 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:20:03,661 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:20:11,280 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:20:18,832 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:20:26,464 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:20:34,136 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:20:41,836 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:20:49,441 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:20:57,074 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:21:04,692 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:21:10,802 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:21:12,918 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:21:20,872 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:21:28,960 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:21:36,574 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:21:44,186 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:21:49,998 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:21:57,894 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:22:05,574 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:22:13,183 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:22:20,788 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:22:28,465 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:22:36,174 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:22:43,798 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:22:51,563 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:22:58,911 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:23:00,354 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:23:04,519 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:23:12,819 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:23:20,737 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:23:22,362 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:23:31,127 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:23:37,615 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:23:45,424 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:23:53,075 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:23:58,819 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:03,850 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:05,026 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:11,354 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:16,233 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:17,796 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:25,981 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:28,835 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:29,483 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:37,350 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:38,521 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:44,441 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:24:53,433 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:01,664 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:02,577 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:05,365 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:05,956 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:13,810 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:17,520 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:23,620 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:25,061 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:25,740 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:28,135 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:32,548 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:37,200 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:39,717 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:43,616 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:48,950 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:52,673 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:25:57,240 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:06,298 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:12,636 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:16,150 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:18,492 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:20,823 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:24,288 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:28,142 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:29,624 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:31,522 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:38,890 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:46,702 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:26:54,725 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:27:02,683 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:27:04,566 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:27:06,693 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:38:40,212 INFO vaniidesk Seed data already present
+2026-12-21 09:38:42,953 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 09:39:00,220 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "H:\projects\VaaniDesk-main\src\ws.py", line 76, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "H:\projects\VaaniDesk-main\.venv\Lib\site-packages\starlette\websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-21 09:39:00,725 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 09:39:09,117 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:09,695 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:11,733 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:12,245 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:13,917 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:16,149 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:16,919 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:17,685 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:18,530 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:19,103 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:21,526 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:22,683 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:24,287 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:26,526 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:27,223 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:27,990 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:29,141 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:30,558 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:31,457 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:34,916 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:36,606 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:39,364 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:40,897 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:43,849 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:44,387 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:48,013 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:48,655 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:49,438 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:50,760 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:53,354 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:39:57,968 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:00,013 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:04,467 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:08,366 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:10,706 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:19,930 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:25,116 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:25,765 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:32,776 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:33,748 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:36,897 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:38,589 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:39,501 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:50,093 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:54,367 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:55,637 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:56,482 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:40:58,305 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:03,865 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:05,327 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:07,510 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:12,066 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:20,091 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:22,067 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:23,855 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:24,637 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:26,040 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:26,492 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:27,369 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:29,748 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:31,910 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:33,125 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:34,953 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:37,976 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:38,686 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:39,983 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:42,150 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:50,208 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:52,578 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:54,312 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:55,033 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:41:57,554 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:01,822 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:04,296 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:06,011 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:07,166 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:07,979 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:08,682 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:09,347 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:10,026 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:12,615 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:14,942 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:19,562 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:21,148 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:22,545 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:23,861 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:25,058 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:26,104 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:27,288 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:29,076 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:31,335 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:36,982 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:39,466 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:42,009 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:43,832 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:44,806 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:48,647 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:49,485 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:52,460 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:54,447 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:42:55,048 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:00,284 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:04,712 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:07,520 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:09,410 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:10,014 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:11,392 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:12,510 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:15,364 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:16,025 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:18,458 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:22,520 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:25,528 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:26,392 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:27,036 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:28,158 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:28,758 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:30,526 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:38,369 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:56,712 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:58,308 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:43:59,801 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:01,272 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:03,748 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:05,093 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:06,308 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:07,789 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:11,380 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:19,652 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:22,854 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:24,135 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:25,823 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:28,340 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:34,128 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:36,114 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:36,984 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:41,517 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:44,447 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:45,459 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:46,536 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:48,136 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:48,732 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:50,234 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:52,000 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:55,690 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:44:59,990 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:01,702 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:03,620 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:06,696 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:10,458 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:12,641 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:13,184 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:14,127 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:15,808 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:16,603 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:19,802 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:22,633 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:25,172 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:33,848 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:36,545 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:38,469 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:39,248 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:40,103 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:40,745 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:43,118 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:43,638 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:46,046 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:47,195 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:47,672 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:50,502 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:52,022 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:53,200 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:54,397 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:55,858 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:56,692 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:45:57,686 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:02,419 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:03,873 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:05,200 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:05,900 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:07,346 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:12,267 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:12,909 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:14,440 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:16,877 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:17,849 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:18,376 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:20,970 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:28,785 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:29,464 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:32,039 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:33,129 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:34,294 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:35,422 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:37,165 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:42,744 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:44,383 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:47,574 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:48,560 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:49,970 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:51,104 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:53,667 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:54,650 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:57,558 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:46:58,109 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:00,108 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:00,579 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:02,514 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:09,213 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:11,101 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:11,675 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:12,287 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:20,624 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:22,789 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:24,523 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:34,387 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:36,212 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:36,944 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:37,986 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:39,642 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:40,443 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:40,906 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:41,621 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:42,473 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:43,785 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:44,726 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:46,100 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:48,770 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:51,458 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:55,634 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:56,303 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:58,283 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:47:59,331 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:00,084 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:01,787 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:03,697 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:04,613 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:05,553 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:06,827 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:08,061 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:08,673 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:09,996 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:14,192 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:15,581 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:16,936 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:27,323 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:37,544 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:48,754 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:53,291 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:54,735 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:56,145 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:48:56,669 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:00,086 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:00,790 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:02,232 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:03,508 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:03,958 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:06,595 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:11,421 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:12,081 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:16,499 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:25,115 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:28,370 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:35,426 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:36,557 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:37,342 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:38,865 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:39,928 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:42,268 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:45,530 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:48,337 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:53,690 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:54,271 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:55,000 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:55,928 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:56,577 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:57,691 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:49:58,663 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:01,512 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:04,011 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:08,883 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:09,651 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:10,275 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:12,748 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:13,852 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:14,748 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:19,745 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:20,793 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:24,404 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:26,314 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:29,726 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:30,340 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:30,975 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:34,267 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:43,855 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:49,418 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:51,546 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:53,683 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:54,612 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:55,663 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:50:58,678 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:00,536 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:02,319 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:03,210 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:03,855 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:05,617 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:11,067 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:12,991 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:15,557 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:20,325 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:22,704 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:24,895 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:25,363 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:26,453 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:27,000 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:27,750 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:31,334 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:32,593 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:43,108 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:47,017 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:51,079 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:53,963 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:54,481 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:56,658 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:51:58,755 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:00,779 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:02,066 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:02,669 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:07,657 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:08,916 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:10,915 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:11,447 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:13,781 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:16,065 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:18,120 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:24,159 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:26,634 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:28,083 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:28,616 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:29,995 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:32,162 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:33,826 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:35,887 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:37,512 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:39,617 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:40,823 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:42,118 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:42,826 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:44,116 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:45,410 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:46,054 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:46,611 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:49,046 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:52,837 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:53,845 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:57,205 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:58,782 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:52:59,946 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:01,190 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:03,051 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:04,676 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:05,517 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:06,030 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:07,583 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:15,919 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:20,419 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:21,727 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:22,186 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:23,994 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:25,428 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:26,297 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:28,152 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:29,911 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:30,869 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:32,700 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:33,866 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:35,933 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:36,644 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:38,572 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:41,920 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:47,109 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:49,330 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:50,090 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:51,514 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:53,603 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:54,071 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:54,718 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:55,621 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:56,538 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:53:58,418 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:00,795 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:02,095 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:02,693 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:03,077 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:03,529 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:05,206 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:06,877 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:07,386 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:12,059 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:13,340 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:15,122 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:17,991 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:18,925 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:23,094 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:25,763 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:27,052 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:30,260 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:31,265 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:35,077 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:36,917 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:38,305 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:40,594 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:41,911 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:42,395 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:43,106 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:46,523 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:52,502 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:54,266 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:55,191 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:56,616 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:57,414 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:57,862 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:54:59,373 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:00,364 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:01,033 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:05,442 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:06,972 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:07,981 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:10,271 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:11,810 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:15,633 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:18,179 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:26,004 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:33,788 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:41,567 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:49,206 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:51,925 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:53,063 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:55:59,495 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:00,074 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:07,802 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:15,674 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:23,335 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:30,928 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:38,093 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:38,786 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:39,838 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:41,830 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:42,730 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:43,191 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:45,865 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:46,440 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:49,411 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:54,839 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:55,576 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:56:56,550 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:57:04,265 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:57:12,015 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:57:19,719 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:57:27,563 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:57:35,270 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:57:38,549 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:57:46,290 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:57:53,996 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:58:02,362 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:58:10,074 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:58:17,652 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:58:25,462 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:58:33,239 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:58:39,909 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:58:47,662 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:58:53,355 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:01,229 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:08,989 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:16,704 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:24,502 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:26,315 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:34,315 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:42,281 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:48,108 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:48,977 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:50,476 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:51,382 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:52,206 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:52,978 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:53,467 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:55,000 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:55,724 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 09:59:59,915 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:00,362 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:06,690 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:14,461 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:22,430 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:25,378 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:26,456 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:34,213 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:41,958 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:42,482 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:43,907 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:00:52,322 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:00,492 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:08,473 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:16,263 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:20,185 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:20,837 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:22,348 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:25,385 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:26,861 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:32,543 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:36,290 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:44,139 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:01:51,811 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:00,033 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:01,100 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:09,169 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:16,888 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:24,645 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:31,539 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:32,114 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:40,726 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:48,778 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:56,692 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:57,664 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:02:59,468 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:03:07,599 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:03:15,460 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:03:15,999 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:03:23,844 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:03:31,652 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:03:39,401 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:03:47,118 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:03:54,902 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:03:58,522 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:04:06,157 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:04:13,815 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:04:21,662 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:04:29,423 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:04:37,160 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:04:44,843 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:04:52,576 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:00,301 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:08,061 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:10,705 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:18,604 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:23,564 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:24,599 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:26,151 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:32,164 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:33,875 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:36,831 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:40,475 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:43,948 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:46,296 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:47,130 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:48,663 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:50,211 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:51,096 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:53,137 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:55,860 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:57,625 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:05:59,536 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "H:\projects\VaaniDesk-main\src\ws.py", line 76, in desk_socket
+    text="Namaste! I can help you browse events or register. What would you like?",
+              ^^^^^^^^^^^^^^^^^^
+  File "H:\projects\VaaniDesk-main\.venv\Lib\site-packages\starlette\websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-21 10:05:59,715 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 10:06:06,341 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:09,529 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:11,460 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:12,420 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:13,123 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:14,212 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:14,967 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:17,794 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:18,306 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:19,076 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:19,783 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:26,361 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:27,515 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:28,613 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:29,316 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:29,890 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:31,034 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:32,055 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:33,415 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:34,436 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:38,142 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:41,399 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:42,166 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:44,728 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:47,644 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:50,418 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:51,739 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:52,666 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:53,624 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:55,589 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:57,557 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:06:59,457 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:02,648 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:04,739 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:06,958 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:12,317 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:19,118 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:21,285 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:25,394 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:26,540 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:28,119 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:29,663 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:30,279 WARNING vaniidesk.ws STT failed: Voice service unavailable
+2026-12-21 10:07:41,561 INFO vaniidesk Seed data already present
+2026-12-21 10:07:42,097 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 11:20:54,554 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "H:\projects\VaaniDesk-main\src\ws.py", line 83, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "H:\projects\VaaniDesk-main\.venv\Lib\site-packages\starlette\websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-21 13:05:01,050 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 13:18:30,306 INFO vaniidesk Seed data already present
+2026-12-21 13:22:19,898 INFO vaniidesk Seed data already present
+2026-12-21 13:23:59,319 INFO vaniidesk Seed data already present
+2026-12-21 13:34:02,283 INFO vaniidesk Seed data already present
+2026-12-21 13:37:40,448 INFO vaniidesk Seed data already present
+2026-12-21 13:41:47,248 INFO vaniidesk Seed data already present
+2026-12-21 13:42:00,559 INFO vaniidesk Seed data already present
+2026-12-21 13:43:33,663 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 13:43:45,907 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:43:47,729 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:43:48,178 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 400 Bad Request"
+2026-12-21 13:43:48,178 WARNING vaniidesk.agent Dialog model gemini-3.5-flash-lite failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[0].parameters\': Cannot find field.\nInvalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[1].parameters\': Cannot find field.\nInvalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[2].parameters\': Cannot find field.\nInvalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[3].parameters\': Cannot find field.\nInvalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[4].parameters\': Cannot find field.\nInvalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[5].parameters\': Cannot find field.\nInvalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[6].parameters\': Cannot find field.\nInvalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[7].parameters\': Cannot find field.\nInvalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[8].parameters\': Cannot find field.\nInvalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[9].parameters\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.BadRequest', 'fieldViolations': [{'field': 'tools[0].function_declarations[0].parameters', 'description': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[0].parameters\': Cannot find field.'}, {'field': 'tools[0].function_declarations[1].parameters', 'description': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[1].parameters\': Cannot find field.'}, {'field': 'tools[0].function_declarations[2].parameters', 'description': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[2].parameters\': Cannot find field.'}, {'field': 'tools[0].function_declarations[3].parameters', 'description': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[3].parameters\': Cannot find field.'}, {'field': 'tools[0].function_declarations[4].parameters', 'description': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[4].parameters\': Cannot find field.'}, {'field': 'tools[0].function_declarations[5].parameters', 'description': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[5].parameters\': Cannot find field.'}, {'field': 'tools[0].function_declarations[6].parameters', 'description': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[6].parameters\': Cannot find field.'}, {'field': 'tools[0].function_declarations[7].parameters', 'description': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[7].parameters\': Cannot find field.'}, {'field': 'tools[0].function_declarations[8].parameters', 'description': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[8].parameters\': Cannot find field.'}, {'field': 'tools[0].function_declarations[9].parameters', 'description': 'Invalid JSON payload received. Unknown name "additional_properties" at \'tools[0].function_declarations[9].parameters\': Cannot find field.'}]}]}}
+2026-12-21 13:43:49,225 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=8170706be0ac4bc68ecb3b1d4d72dadc'
+2026-12-21 13:43:49,233 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:43:50,952 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:43:51,000 WARNING vaniidesk.agent Dialog model gemini-3.5-flash-lite failed: 16 validation errors for _GenerateContentParameters
+contents.Content
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.str
+  Input should be a valid string [type=string_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.File
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.Part
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.list[union[str,File,Part]].1.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[str,File,Part]].1.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Content.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.list[union[str,File,Part]]
+  Input should be a valid list [type=list_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/list_type
+2026-12-21 13:43:51,817 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=82942a3a805f4fc9bd3a418f1f779ab2'
+2026-12-21 13:44:01,924 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:44:04,122 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:44:04,327 WARNING vaniidesk.agent Dialog model gemini-3.5-flash-lite failed: 28 validation errors for _GenerateContentParameters
+contents.Content
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.str
+  Input should be a valid string [type=string_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.File
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.Part
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.list[union[str,File,Part]].1.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[str,File,Part]].1.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[str,File,Part]].3.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Content.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.list[union[str,File,Part]]
+  Input should be a valid list [type=list_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/list_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.Content.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.list[union[str,File,Part]]
+  Input should be a valid list [type=list_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/list_type
+2026-12-21 13:44:05,172 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=5f4cbffad7bb4a02ace53d32863027b5'
+2026-12-21 13:44:05,178 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:44:06,849 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:44:06,986 WARNING vaniidesk.agent Dialog model gemini-3.5-flash-lite failed: 40 validation errors for _GenerateContentParameters
+contents.Content
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.str
+  Input should be a valid string [type=string_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.File
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.Part
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.list[union[str,File,Part]].1.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[str,File,Part]].1.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[str,File,Part]].3.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].5.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[str,File,Part]].5.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].5.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].5.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].5.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Content.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.list[union[str,File,Part]]
+  Input should be a valid list [type=list_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/list_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.Content.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.list[union[str,File,Part]]
+  Input should be a valid list [type=list_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/list_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.Content.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.list[union[str,File,Part]]
+  Input should be a valid list [type=list_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/list_type
+2026-12-21 13:44:07,720 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=9fd2232384fb429f88992fc9ef1940c1'
+2026-12-21 13:44:07,725 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:44:09,934 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:44:10,061 WARNING vaniidesk.agent Dialog model gemini-3.5-flash-lite failed: 52 validation errors for _GenerateContentParameters
+contents.Content
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.str
+  Input should be a valid string [type=string_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.File
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.Part
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value=[Content(
+  parts=[
+    P...),
+  ],
+  role='user'
+)], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.10/v/model_attributes_type
+contents.list[union[str,File,Part]].1.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[str,File,Part]].1.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].1.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[str,File,Part]].3.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].3.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].5.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[str,File,Part]].5.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].5.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].5.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].5.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].7.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[str,File,Part]].7.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].7.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].7.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[str,File,Part]].7.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Content.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].1.list[union[str,File,Part]]
+  Input should be a valid list [type=list_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/list_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.Content.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].3.list[union[str,File,Part]]
+  Input should be a valid list [type=list_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/list_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.Content.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].5.list[union[str,File,Part]]
+  Input should be a valid list [type=list_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/list_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].7.Content.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].7.str
+  Input should be a valid string [type=string_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/string_type
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].7.File.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].7.File.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].7.Part.role
+  Extra inputs are not permitted [type=extra_forbidden, input_value='assistant', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].7.Part.content
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Voice service unavailable', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden
+contents.list[union[Content,str,File,Part,list[union[str,File,Part]]]].7.list[union[str,File,Part]]
+  Input should be a valid list [type=list_type, input_value={'role': 'assistant', 'co...ce service unavailable'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/list_type
+2026-12-21 13:44:10,824 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=05b5798ed08348778d5432be2d773cda'
+2026-12-21 13:47:37,723 INFO vaniidesk Seed data already present
+2026-12-21 13:47:38,520 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 13:50:00,481 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "H:\projects\VaaniDesk-main\src\ws.py", line 83, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "H:\projects\VaaniDesk-main\.venv\Lib\site-packages\starlette\websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-21 13:50:00,635 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 13:54:23,505 INFO vaniidesk Seed data already present
+2026-12-21 13:54:23,882 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 13:56:29,204 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "H:\projects\VaaniDesk-main\src\ws.py", line 83, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "H:\projects\VaaniDesk-main\.venv\Lib\site-packages\starlette\websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-21 13:56:29,703 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 13:56:31,899 ERROR vaniidesk.ws Desk websocket failed
+Traceback (most recent call last):
+  File "H:\projects\VaaniDesk-main\src\ws.py", line 83, in desk_socket
+    message = await ws.receive()
+              ^^^^^^^^^^^^^^^^^^
+  File "H:\projects\VaaniDesk-main\.venv\Lib\site-packages\starlette\websockets.py", line 56, in receive
+    raise RuntimeError('Cannot call "receive" once a disconnect message has been received.')
+RuntimeError: Cannot call "receive" once a disconnect message has been received.
+2026-12-21 13:56:31,972 INFO vaniidesk.audio Silero VAD not installed; using RMS fallback VAD.
+2026-12-21 13:56:52,615 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:56:54,298 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:56:55,651 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:56:56,760 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=64a2ae86b5d24a9a819bccbc9c091cf0'
+2026-12-21 13:56:56,778 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:56:58,244 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:01,518 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:02,478 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=ca9bdd2f79354967a6363163f92fc143'
+2026-12-21 13:57:02,503 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:04,718 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:04,843 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:06,368 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:14,458 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:18,749 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:19,975 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:24,573 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:25,574 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=99d79e94c52348459e65733e90964d41'
+2026-12-21 13:57:25,581 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:30,250 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:30,258 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:31,834 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:31,839 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:36,675 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:36,688 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:40,593 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:40,604 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:41,644 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:41,648 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:42,997 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:43,210 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-21 13:57:43,211 WARNING vaniidesk.agent Dialog model gemini-3.5-flash-lite failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 3.892042013s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '3s'}]}}
+2026-12-21 13:57:44,091 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=d33627c544bb4428aa78bf4696b97c2a'
+2026-12-21 13:57:53,743 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:56,130 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:57:58,285 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:57:59,906 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:00,877 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:01,752 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:02,717 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=158fc596b975450eb7dbe013a73bfe58'
+2026-12-21 13:58:03,661 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:58:05,261 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:08,557 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:09,409 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:10,542 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=7f5dec6727a7438c9f8d569bd16afdd8'
+2026-12-21 13:58:16,537 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:58:19,576 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:22,745 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:26,871 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:28,075 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=48aad47d76ea432e9b1b1a9718fb8617'
+2026-12-21 13:58:29,106 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:58:31,149 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:40,392 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:58:42,229 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:43,213 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:44,336 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:58:45,210 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=ca9a80f85f5d43f4a07a56e576f00aae'
+2026-12-21 13:58:56,680 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:01,688 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:03,788 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:08,124 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:09,114 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:10,320 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:13,114 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:18,311 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:22,023 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:23,189 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:24,083 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=2ad86404cc9a46e3b6ccea9aa23fe06a'
+2026-12-21 13:59:24,099 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:28,648 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:28,663 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:33,120 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:33,123 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:35,192 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:36,513 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:37,388 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=89d3b8d854c94263a4df6645205b7272'
+2026-12-21 13:59:37,432 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:39,046 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:39,065 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:42,683 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:42,706 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:46,138 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:47,408 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:48,379 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=46cdf6fecadb4d3fba6a9703d913966e'
+2026-12-21 13:59:48,409 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:49,661 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:53,035 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:53,999 WARNING vaniidesk.ws TTS failed: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=597ce65c71bf4910b1bff5d6cdd4495e'
+2026-12-21 13:59:54,027 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:55,675 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:55,679 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:57,165 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:57,175 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 13:59:58,560 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 13:59:58,570 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 14:00:03,286 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 14:00:03,293 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 14:00:07,366 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 14:00:07,372 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 14:00:11,910 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 14:00:11,920 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 14:00:13,463 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 14:00:13,468 INFO google_genai.models AFC is enabled with max remote calls: 10.
+2026-12-21 14:00:16,781 INFO httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 14:00:16,804 INFO google_genai.models AFC is enabled with max remote calls: 10.
