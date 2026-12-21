@@ -1,0 +1,60 @@
+:root {
+  color: #172033;
+  background: #f6f8fb;
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: #f6f8fb; }
+.desk { min-height: 100vh; display: grid; grid-template-rows: 84px minmax(0, 1fr) 92px; }
+.brand { display: flex; align-items: center; gap: 12px; padding: 16px 32px; border-bottom: 1px solid #e5e9f0; background: #fff; }
+.brand-mark { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 14px; background: #665cf6; color: white; font-size: 22px; font-weight: 800; }
+.brand h1 { margin: 0; font-size: 22px; }
+.brand p { margin: 3px 0 0; color: #7a8499; font-size: 13px; }
+
+.workspace { min-height: 0; display: grid; grid-template-columns: minmax(280px, 38%) 1fr; }
+.conversation, .events { min-height: 0; padding: 24px 32px; }
+.conversation { border-right: 1px solid #e5e9f0; background: #fbfcfe; }
+.conversation h2, .events h2 { margin: 0 0 18px; font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: #8790a3; }
+.transcript { height: calc(100vh - 238px); overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding-right: 8px; }
+.bubble { max-width: 88%; padding: 13px 16px; border-radius: 18px; line-height: 1.45; font-size: 15px; }
+.bubble.student { align-self: flex-start; background: #fff; border: 1px solid #e4e8ef; border-bottom-left-radius: 5px; }
+.bubble.agent { align-self: flex-end; background: #665cf6; color: #fff; border-bottom-right-radius: 5px; }
+
+.event-grid { height: calc(100vh - 238px); overflow-y: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); align-content: start; gap: 14px; padding-right: 8px; }
+.event-card { background: #fff; border: 1px solid #e5e9f0; border-radius: 16px; padding: 18px; box-shadow: 0 5px 18px rgba(27, 38, 59, .04); }
+.event-card.confirmation { border-color: #665cf6; box-shadow: 0 8px 24px rgba(102, 92, 246, .12); }
+.event-card h3 { margin: 0 0 10px; font-size: 17px; }
+.event-meta { margin: 5px 0; color: #667087; font-size: 13px; }
+.slots { margin-top: 14px; }
+.slots-row { display: flex; justify-content: space-between; font-size: 12px; color: #667087; }
+.slot-track { height: 7px; margin-top: 7px; overflow: hidden; border-radius: 99px; background: #edf0f5; }
+.slot-fill { height: 100%; border-radius: 99px; background: #665cf6; }
+.reg-code { display: inline-block; margin-top: 12px; padding: 7px 10px; border-radius: 8px; background: #efefff; color: #4c43c4; font-weight: 800; letter-spacing: .04em; }
+
+.status-bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 16px 32px; border-top: 1px solid #e5e9f0; background: #fff; }
+.status { grid-column: 2; display: flex; align-items: center; gap: 9px; color: #667087; font-weight: 650; }
+.status-dot { width: 9px; height: 9px; border-radius: 50%; background: #7da58a; box-shadow: 0 0 0 4px #edf6ef; }
+.status[data-state="thinking"] .status-dot { background: #e8a33a; box-shadow: 0 0 0 4px #fdf2df; }
+.status[data-state="speaking"] .status-dot { background: #665cf6; box-shadow: 0 0 0 4px #efefff; }
+.mic-button { grid-column: 3; justify-self: end; width: 60px; height: 60px; border: 0; border-radius: 50%; background: #665cf6; color: #fff; cursor: pointer; box-shadow: 0 8px 24px rgba(102, 92, 246, .28); }
+.mic-button svg { width: 26px; fill: currentColor; }
+.mic-button[aria-pressed="true"] { background: #ef5b67; box-shadow: 0 8px 24px rgba(239, 91, 103, .25); }
+.mic-button:disabled { cursor: wait; opacity: .55; }
+
+dialog { width: min(680px, calc(100vw - 32px)); border: 0; border-radius: 18px; padding: 24px; box-shadow: 0 24px 80px rgba(20, 28, 45, .25); }
+dialog::backdrop { background: rgba(23, 32, 51, .42); }
+dialog button { border: 0; border-radius: 9px; padding: 10px 14px; background: #665cf6; color: white; cursor: pointer; }
+
+@media (max-width: 760px) {
+  .desk { grid-template-rows: 72px minmax(0, 1fr) 82px; }
+  .brand { padding: 12px 18px; }
+  .workspace { grid-template-columns: 1fr; overflow-y: auto; }
+  .conversation { border-right: 0; border-bottom: 1px solid #e5e9f0; }
+  .conversation, .events { padding: 18px; }
+  .transcript, .event-grid { height: 280px; }
+  .status-bar { padding: 11px 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
